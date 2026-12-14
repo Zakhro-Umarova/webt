@@ -1,0 +1,43 @@
+@import "@fontsource-variable/inter";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 22% 96.5%;
+  --foreground: 226 42% 12%;
+  --card: 0 0% 100%;
+  --border: 220 16% 88%;
+  --ring: 231 55% 45%;
+  --muted: 220 18% 93%;
+  --muted-foreground: 222 12% 36%;
+  --primary: 231 52% 24%;
+  --primary-foreground: 0 0% 100%;
+  --primary-soft: 231 60% 95%;
+  --accent: 187 92% 28%;
+  --accent-foreground: 0 0% 100%;
+  --accent-soft: 187 70% 93%;
+  --success: 152 62% 27%;
+  --success-soft: 152 50% 92%;
+  --warning: 32 92% 30%;
+  --warning-soft: 40 95% 91%;
+  --danger: 0 68% 42%;
+  --danger-soft: 0 80% 95%;
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background; }
+  h1, h2, h3 { @apply tracking-tight; }
+}
+
+@layer components {
+  .prose-lms p { @apply leading-7 text-foreground/90; }
+  .prose-lms p + p { @apply mt-3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

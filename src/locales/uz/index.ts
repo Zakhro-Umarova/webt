@@ -1,0 +1,112 @@
+import type { Dict } from "../en";
+
+const uz: Dict = {
+  app: {
+    title: "Web-texnologiyalar",
+    code: "WEBT5905",
+    skip: "Asosiy mazmunga o‘tish",
+    menu: "Menyuni ochish",
+    close: "Menyuni yopish",
+    footer: "“Web-texnologiyalar” (WEBT5905) fani uchun o‘quv platforma, ta’lim yo‘nalishi 60110600 – Matematika-informatika. Mazmun rasmiy o‘quv dasturiga asoslangan.",
+    privacy: "Maxfiylik: o‘zlashtirish natijalari, test natijalari, javoblar va belgilangan resurslar faqat shu brauzerda (localStorage) saqlanadi. Hisob (akkaunt) yo‘q, hech narsa serverga yuborilmaydi.",
+    createdBy: "Muallif: Zaxro Umarova",
+  },
+  
+  nav: {
+    home: "Bosh sahifa", modules: "O‘quv kontenti", videos: "Video darslar", scenarios: "Muammoli vaziyatlar",
+    cases: "Kazus topshiriqlar", tests: "Testlar", assignments: "Mustaqil ta’lim", resources: "Resurslar",
+    progress: "Mening natijalarim", language: "Til", main: "Asosiy navigatsiya",
+    syllabus: "Sillabus",
+  },
+  lang: { uz: "O‘zbekcha", ru: "Русский", en: "English" },
+  level: { beginner: "Boshlang‘ich", intermediate: "O‘rta", advanced: "Murakkab" },
+  common: {
+    hoursShort: "soat", search: "Qidirish…", all: "Barchasi", noResults: "Tanlangan filtrlar bo‘yicha hech narsa topilmadi.", back: "Orqaga",
+    open: "Ochish", prev: "Oldingi", next: "Keyingi", external: "yangi oynada ochiladi", reset: "Filtrlarni tozalash",
+  },
+  home: {
+    badge: "Universitet fani · 9-semestr",
+    heroTitle: "Veb qanday ishlashini o‘rganing – va undan ta’limda foydalaning",
+    heroText: "Web 1.0–4.0, boy internet ilovalari hamda ta’limiy resurslar yaratish uchun onlayn vositalar (aqlli xaritalar, multimedia, virtual plakat va interaktiv nashrlar) bo‘yicha interaktiv kurs.",
+    start: "O‘qishni boshlash", watchVideo: "Video darslar",
+    ects: "ECTS kredit", hours: "jami soat", semester: "semestr", formats: "o‘qitish shakli",
+    formatsText: "Ma’ruza 8 soat · Amaliy 8 soat · Laboratoriya 8 soat · Mustaqil ta’lim 126 soat",
+    outcomesTitle: "Nimalarni uddalay olasiz", outcomesSub: "Rasmiy o‘quv dasturidagi ta’lim natijalari",
+    progressTitle: "Sizning natijangiz", progressHint: "Faqat shu brauzerda saqlanadi.", details: "Shaxsiy kabinetni ochish",
+    modulesTitle: "O‘quv modullari", modulesSub: "O‘quv dasturiga mos o‘nta modul",
+    recentTitle: "Yaqinda qo‘shilgan resurslar", featuredTitle: "Tavsiya etilgan video dars",
+    quickTitle: "Tezkor navigatsiya", continue: "To‘xtagan joyingizdan davom eting", noVisits: "Istalgan modulni oching – u shu yerda ko‘rinadi.",
+    viewAll: "Barchasini ko‘rish",
+  },
+  
+  syllabus: {
+  download: "PDF yuklab olish",
+  open: "Alohida oynada ochish",
+  },
+  
+  modules: {
+    title: "O‘quv kontenti", subtitle: "O‘quv dasturidagi M1–M4 ma’ruzalar, A1–A4 amaliy va L1–L4 laboratoriya mashg‘ulotlarini qamrab olgan o‘nta modul.",
+    syllabusTitle: "O‘quv dasturi tuzilmasi", lectures: "Ma’ruzalar (M)", practical: "Amaliy mashg‘ulotlar (A)", labs: "Laboratoriya mashg‘ulotlari (L)",
+    objectives: "O‘quv maqsadlari", intro: "Kirish", theory: "Nazariya", concepts: "Muhim tushunchalar", examples: "Misollar",
+    applications: "Amaliy qo‘llanilishi", diagram: "Illyustratsiya", takeaways: "Asosiy xulosalar", selfAssessment: "O‘z-o‘zini baholash savollari",
+    relatedVideos: "Bog‘liq videolar", relatedResources: "Qo‘shimcha o‘quv resurslari", syllabus: "O‘quv dasturi bandlari",
+    markDone: "Modulni o‘zlashtirilgan deb belgilash", done: "O‘zlashtirildi ✓", testYourself: "Shu modul bo‘yicha o‘zingizni sinang",
+    module: "Modul", topics: "mavzu", notFound: "Modul topilmadi.",
+  },
+  videos: {
+    title: "Video darslar", subtitle: "Ta’limiy videolarni tomosha qiling va bilimlaringizni kengaytiring.",
+    search: "Video qidirish…", allModules: "Barcha modullar", allLanguages: "Barcha tillar", allProviders: "Barcha manbalar",
+    notConfigured: "Video hali ulanmagan", notConfiguredHint: "Bu namunaviy yozuv. src/data/videos.ts faylini ochib, “{{id}}” uchun videoUrl qiymatini kiriting – pleyer uni avtomatik ko‘rsatadi.",
+    noVideoSupport: "Brauzeringiz HTML5 videoni qo‘llab-quvvatlamaydi.", sample: "Namuna", recommended: "Keyingi tavsiya",
+    module: "Modul", source: "Manba", language: "Til", duration: "Davomiyligi", gallery: "Barcha videolar", watching: "Hozir ijro etilmoqda",
+    provider: { youtube: "YouTube", vimeo: "Vimeo", mp4: "MP4 havola", local: "Lokal fayl" }, notFound: "Video topilmadi.",
+  },
+  scenarios: {
+    title: "Muammoli vaziyatlar", subtitle: "Ta’lim amaliyotidan olingan real vaziyatlar. Tahlil qiling, qaror qabul qiling va tanlovingizni asoslang.",
+    scenario: "Vaziyat", context: "Real hayotiy kontekst", problem: "Muammo", objectives: "O‘quv maqsadlari", guiding: "Yo‘naltiruvchi savollar",
+    tasks: "Talabalar uchun topshiriqlar", criteria: "Kutilayotgan yechim mezonlari", reflection: "Refleksiya savollari", open: "Vaziyatni ochish", notFound: "Vaziyat topilmadi.", all: "Barcha vaziyatlar",
+  },
+  cases: {
+    title: "Kazus topshiriqlar", subtitle: "Murakkabligi ortib boruvchi kazuslar ustida ishlang. Javoblaringiz shu brauzerda saqlanadi va istalgan vaqtda tahrirlanadi.",
+    case: "Kazus", situation: "Vaziyat", data: "Boshlang‘ich ma’lumotlar", problem: "Muammo", assignment: "Talaba topshirig‘i", questions: "Tahliliy savollar",
+    answer: "Sizning javobingiz", placeholder: "Tahlilingizni shu yerga yozing…", save: "Javobni saqlash", saved: "Javob saqlandi", clear: "Javobni tozalash",
+    lastSaved: "Oxirgi saqlash", unsaved: "Saqlanmagan o‘zgarishlar bor", answered: "Javob berilgan", notAnswered: "Javob berilmagan",
+    criteria: "Tavsiya etiladigan baholash mezonlari", model: "Namunaviy yechim", showModel: "Namunaviy yechimni ko‘rsatish", hideModel: "Namunaviy yechimni yashirish",
+    modelHint: "Avval o‘z javobingizni yozib ko‘ring.", level: "Daraja", words: "so‘z", notFound: "Kazus topilmadi.", all: "Barcha kazuslar",
+  },
+  tests: {
+    title: "Testlar", subtitle: "Bilimingizni tekshiring. Savollar va javob variantlari har safar aralashtiriladi.",
+    setup: "Testni tanlang", number: "Savollar soni", q10: "10 ta savol", q20: "20 ta savol", full: "To‘liq test",
+    scope: "Mavzu", allModules: "Barcha modullar", available: "Mavjud savollar: {{n}}", start: "Testni boshlash",
+    question: "{{n}}-savol, jami {{total}} ta", answered: "Javob berilgan: {{n}}", next: "Keyingi", prev: "Oldingi", finish: "Testni yakunlash",
+    finishLeft: "Yakunlash (javobsiz: {{n}})", correct: "To‘g‘ri!", wrong: "Noto‘g‘ri.", rightAnswer: "To‘g‘ri javob", explanation: "Izoh",
+    navigation: "Savollar bo‘ylab navigatsiya", yourScore: "Sizning natijangiz", result: "{{t}} tadan {{c}} tasi to‘g‘ri", restart: "Testni qaytadan boshlash", newTest: "Yangi test",
+    review: "Javoblaringizni ko‘rib chiqing", yourChoice: "Sizning javobingiz", noAnswer: "Javob berilmagan", history: "Urinishlaringiz", noHistory: "Hozircha urinishlar yo‘q.",
+    excellent: "Ajoyib natija!", good: "Yaxshi natija – izohlarni o‘qib, yanada yaxshilang.", keepGoing: "Davom eting – modullarni qayta ko‘rib, yana urinib ko‘ring.",
+    attempt: "Urinish", scopeAll: "Barcha modullar",
+  },
+  assignments: {
+    title: "Mustaqil ta’lim", subtitle: "O‘quv dasturidagi 30 ta mustaqil ta’lim topshirig‘i (126 soat). Ularning uchdan bir qismi kichik guruhlarda bajarilishi kerak.",
+    number: "Topshiriq", topic: "Mavzu", description: "Tavsif", objectives: "O‘quv maqsadlari", outcome: "Kutilayotgan natija", tools: "Tavsiya etilgan vositalar",
+    workload: "Taxminiy yuklama", submission: "Topshirish bo‘yicha ko‘rsatma", markDone: "Bajarilgan deb belgilash", undo: "Bajarilmagan deb belgilash", progress: "Bajarilgan",
+    status: { all: "Barchasi", done: "Bajarilgan", todo: "Bajarilishi kerak" }, cat: "Yo‘nalish", hoursWord: "soat", group: "Guruhda bajarish tavsiya etiladi",
+    category: { history: "Web 1.0–4.0", ria: "RIA va MVC", mindmap: "Aqlli xaritalar", multimedia: "Interaktiv multimedia", slideshow: "Slayd shou", calameo: "Calameo", glogster: "Glogster" },
+    totalHours: "{{total}} soatdan {{done}} soati bajarildi", show: "Batafsil", hide: "Yashirish",
+  },
+  resources: {
+    title: "O‘quv resurslari", subtitle: "Kitoblar, hujjatlar, platformalar va qo‘llanmalar. Kerakli resursni belgilab qo‘ying.",
+    search: "Resurs qidirish…", type: { all: "Barcha turlar", book: "Kitoblar", article: "Maqolalar", documentation: "Hujjatlar", platform: "Platformalar", tutorial: "Qo‘llanmalar", reference: "Ma’lumotnomalar" },
+    bookmark: "Belgilab qo‘yish", bookmarked: "Belgilangan", onlyBookmarks: "Faqat belgilanganlar", visit: "Ochish", offline: "Bosma manba – havola yo‘q", syllabusRef: "O‘quv dasturidagi manba", added: "Qo‘shilgan",
+  },
+  progress: {
+    title: "Shaxsiy o‘quv kabinetim", subtitle: "Shu brauzerda saqlangan ma’lumotlar asosida hisoblanadi.",
+    overall: "Umumiy o‘zlashtirish", overallNote: "To‘rt qismning o‘rtachasi: modullar, mustaqil topshiriqlar, kazuslar va eng yaxshi test natijasi.",
+    modules: "O‘zlashtirilgan modullar", assignments: "Mustaqil topshiriqlar", cases: "Javob berilgan kazuslar", testBest: "Eng yaxshi test natijasi",
+    testAverage: "O‘rtacha natija", attempts: "Urinishlar", saved: "Saqlangan resurslar", noSaved: "Belgilangan resurslar yo‘q. Resurslar bo‘limidagi belgilash tugmasidan foydalaning.",
+    recent: "Yaqinda ko‘rilganlar", noRecent: "Hali hech narsa ko‘rilmagan.", tests: "Test natijalari", noTests: "Test urinishlari yo‘q.", privacyTitle: "Ma’lumotlaringiz haqida",
+    reset: "Barcha natijalarni tozalash", resetSure: "Ha, hammasini o‘chirish", cancel: "Bekor qilish", resetDone: "Natijalar tozalandi", resetWarn: "Bu shu brauzerdagi barcha natijalar, javoblar va belgilangan resurslarni o‘chiradi.",
+    goTest: "Test topshirish", goModules: "Modullarni ochish",
+  },
+  notFound: { title: "Sahifa topilmadi", text: "Siz izlayotgan sahifa mavjud emas.", home: "Bosh sahifaga qaytish" },
+};
+export default uz;
